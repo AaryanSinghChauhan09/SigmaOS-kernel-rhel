@@ -1,6 +1,6 @@
 ---
 name: sigmaos-kernel-rhel-maintenance
-description: Maintain SigmaOS-kernel-rhel (sigmaos): RHEL kernel meta-component for SigmaOS fallback compatibility.
+description: "Maintain SigmaOS-kernel-rhel (sigmaos): RHEL kernel meta-component for SigmaOS fallback compatibility."
 ---
 
 # SigmaOS-kernel-rhel Maintenance & Parity Skill
