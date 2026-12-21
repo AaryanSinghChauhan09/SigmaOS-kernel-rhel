@@ -1,6 +1,6 @@
 # SigmaOS-kernel-rhel Component Wiki
 
-RHEL kernel meta-component for SigmaOS fallback compatibility.
+RHEL kernel meta-component for SigmaOS fallback compatibility
 
 ## Overview
 
