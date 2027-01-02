@@ -1,6 +1,7 @@
 ## SigmaOS-kernel-rhel
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-kernel-rhel — Development Plan
 - [kernel-rhel_Wiki](kernel-rhel_Wiki.md) — SigmaOS-kernel-rhel Component Wiki
 
 ## Fleet
